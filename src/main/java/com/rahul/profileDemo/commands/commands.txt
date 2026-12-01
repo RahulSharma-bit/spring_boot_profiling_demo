@@ -1,0 +1,4 @@
+============== Use These Commands in case you are using wrapper of Maven in intellij ==================
+.\mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=prod"
+.\mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=staging"
+.\mvnw.cmd spring-boot:run
