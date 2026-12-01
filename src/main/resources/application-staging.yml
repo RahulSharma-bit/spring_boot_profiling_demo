@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: profileDemo
+
+server:
+  port: 8090
+
+app:
+  welcome:
+    message: "STAGING: Welcome to our Application"
+    code: 200

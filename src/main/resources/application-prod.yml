@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: profileDemo
+
+server:
+  port: 9090
+
+app:
+  welcome:
+    message: "PROD: Welcome to our Application"
+    code: 200
+    users: Apple, Ball, Cat, Dog
